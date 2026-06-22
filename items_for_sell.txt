@@ -1,0 +1,4 @@
+Laptop - 3000
+Desk - 500
+Chair - 200
+
